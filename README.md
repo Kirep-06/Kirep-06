@@ -2,8 +2,6 @@
 
 # Hi, I'm Kirep 👋
 
-Go Backend · Distributed Systems · Open Source
-
 <!-- 等分数提升后取消下方注释即可重新展示 ghfind 评分徽章与开发者卡片
 [![ghfind 评分徽章](https://ghfind.com/api/badge/Kirep-06)](https://ghfind.com/u/Kirep-06)
 
