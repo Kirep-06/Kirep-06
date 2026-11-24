@@ -7,7 +7,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 **Focus**: Go, Distributed Systems, Cloud Native Infrastructure, High-Concurrency Architectures.
-- 🚀 **Open Source**: Actively contributing code and bugfixes to top-tier open-source ecosystems including **TiDB**, **Dapr**, **LocalAI**, **Reloader**, and more.
+- 🚀 **Open Source**: Active open-source contributor, contributing production bugfixes and improvements to ecosystems like **LocalAI** and cloud-native software.
 - 🛠️ **Engineering Philosophy**: Clean architectures, deterministic testing, zero-flakiness, and high-quality software craftsmanship.
 - 📫 **Connect with me**: [GitHub Profile](https://github.com/Kirep-06)
 
@@ -32,16 +32,11 @@
 
 ### 🌐 Open Source Highlights
 
-I believe in contributing meaningful, well-tested code to real-world software. Here are some of the open-source projects I've been contributing to:
+I believe in contributing meaningful, well-tested code to real-world software. Here are some of the open-source projects I've contributed to:
 
 | Ecosystem | Project | Stars | Focus & Impact | Status |
 |---|---|---:|---|:---:|
 | 🤖 **AI Engine** | [mudler/LocalAI](https://github.com/mudler/LocalAI) | `50k+ ⭐` | Fixed unescaped control character handling in JSON GBNF grammar | **Merged** ([#13417](https://github.com/mudler/LocalAI/pull/13417)) |
-| 🗄️ **Distributed DB** | [pingcap/tidb](https://github.com/pingcap/tidb) | `40k+ ⭐` | Pure Go boundary overflow & BIT(16) TopN pushdown fixes | Active ([#73650](https://github.com/pingcap/tidb/pull/73650), [#73652](https://github.com/pingcap/tidb/pull/73652)) |
-| ☁️ **Cloud Native** | [dapr/dapr](https://github.com/dapr/dapr) | `26k+ ⭐` | gRPC client keepalive for standalone placement connection | Active ([#11225](https://github.com/dapr/dapr/pull/11225)) |
-| 🔄 **K8s Controller** | [stakater/Reloader](https://github.com/stakater/Reloader) | `10k+ ⭐` | Deployment restart recovery during pause-period | Active ([#1302](https://github.com/stakater/Reloader/pull/1302)) |
-| ⚡ **Agent / Memory** | [gastownhall/beads](https://github.com/gastownhall/beads) | `28k+ ⭐` | Schema hint, durable filtering, and HTTP target isolation | Active ([#8608](https://github.com/gastownhall/beads/pull/8608), [#8609](https://github.com/gastownhall/beads/pull/8609), [#8611](https://github.com/gastownhall/beads/pull/8611)) |
-| 🚀 **GenAI Infra** | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) | `5k+ ⭐` | Gateway HTTPRoute ready state caching fix | Active ([#3563](https://github.com/vllm-project/aibrix/pull/3563)) |
 
 ---
 
