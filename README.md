@@ -1,6 +1,6 @@
 ## Hi, I'm Kirep 👋
 
-Go Backend Developer · Chengdu, China ｜ Focused on **high-concurrency services**, **caching**, and **reliable async architectures**
+Go Backend Developer · Chengdu, China
 
 [![Go](https://img.shields.io/badge/Go-1.24-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
 [![Gin](https://img.shields.io/badge/Gin-Web-008ECF?style=flat-square)](https://github.com/gin-gonic/gin)
