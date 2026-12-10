@@ -1,6 +1,6 @@
 ## Kirep
 
-Go backend engineer building high-throughput services, low-GC caching primitives, and runtime diagnostics (Go, MySQL, Redis, RabbitMQ, Docker, Linux). Based in Chengdu, China.
+Go backend developer based in Chengdu, China. Writing Go services, tinkering with performance, and building small tools along the way (Go, MySQL, Redis, RabbitMQ, Docker, Linux).
 
 Start with **[WallFlow](https://github.com/Kirep-06/wallflow)** for a full-stack backend system, or **[gocache](https://github.com/Kirep-06/gocache)** for low-level Go performance work.
 
