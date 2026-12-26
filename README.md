@@ -1,43 +1,59 @@
-# Hi, I'm Kirep
+![Kirep · Go, Android and open source · Chengdu at dusk](assets/chengdu.svg)
 
-I'm a Go backend developer based in Chengdu, China. I build APIs, caching systems, and automation tools. I also work on open source, from tracking down stale gateway state to reducing memory allocations in a policy compiler.
+Hi, I'm **Kirep**, a developer in Chengdu, China. I build Android tools and Go services. In open source, I work on the Rego compiler in [Open Policy Agent](https://github.com/open-policy-agent/opa/pull/9824) and metrics in [AIBrix](https://github.com/vllm-project/aibrix/pull/3653).
 
-**Go · Python · MySQL · Redis · RabbitMQ · Docker**
+[My projects](https://github.com/Kirep-06?tab=repositories&type=source) · [Merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AKirep-06+-user%3AKirep-06&type=pullrequests) · [kirep@qq.com](mailto:kirep@qq.com)
 
-## Projects
+<p><img src="assets/go.svg" alt="Go" height="32"> <img src="assets/kotlin.svg" alt="Kotlin" height="32"> <img src="assets/python.svg" alt="Python" height="32"> <img src="assets/mysql.svg" alt="MySQL" height="32"> <img src="assets/redis.svg" alt="Redis" height="32"> <img src="assets/rabbitmq.svg" alt="RabbitMQ" height="32"> <img src="assets/docker.svg" alt="Docker" height="32"></p>
 
-### [WallFlow](https://github.com/Kirep-06/wallflow) · Image sharing community
-[Live demo](https://wall.kirep.top/) · [Vue 3 frontend](https://github.com/Kirep-06/wallflow-web) · [Go backend](https://github.com/Kirep-06/wallflow)
+## Tools & projects
 
-I built the feed and ranking APIs with Gin and GORM. The service checks an in-process cache, then Redis, then MySQL. A transactional outbox keeps database changes and queued events in sync. The Vue client uses ETags to avoid downloading unchanged rankings.
+**[E7M](https://github.com/Kirep-06/E7M)** · Game automation
 
-### [gocache](https://github.com/Kirep-06/gocache) · In-memory cache for Go
+E7M automates tasks in Epic Seven, from refreshing the Secret Shop to running NPC arena battles. It runs on Windows emulators and in the background on Android without root.
 
-WallFlow uses this library as its first cache layer. It stores entries in ring buffers to reduce garbage collection work and splits writes across 256 shards. The repository includes reproducible benchmarks, a RESP server, and examples of reusing caller-provided buffers.
+**[FindAny](https://github.com/Kirep-06/findany)** · Offline Android search
 
-### [FindAny](https://github.com/Kirep-06/findany) · Offline Android file search
+FindAny lets you search for a file and attach it without leaving Android's file picker. It works offline and needs no network permission.
 
-Search local files directly from the Android file picker and attach a result without switching apps. Written in Kotlin, the app works without network permission.
+**[WallFlow](https://github.com/Kirep-06/wallflow)** · Image sharing · [Live demo](https://wall.kirep.top/) · [Vue client](https://github.com/Kirep-06/wallflow-web)
 
-## Merged open source contributions
+I built the feed and ranking APIs in Go. Before querying Redis, WallFlow checks [gocache](https://github.com/Kirep-06/gocache), a library I wrote that stores entries in ring buffers to reduce garbage collection work.
 
-| Project | What changed | Pull request |
-| --- | --- | --- |
-| Open Policy Agent | Reduced heap allocations when rewriting dynamic terms in the Rego compiler. | [#9824](https://github.com/open-policy-agent/opa/pull/9824) |
-| Open Policy Agent | Reused local bindings for repeated `data` and `input` references while preserving type checks. | [#9763](https://github.com/open-policy-agent/opa/pull/9763) |
-| Open Policy Agent | Fixed a formatter bug that could drop collection contents and comments in `in` expressions. | [#9644](https://github.com/open-policy-agent/opa/pull/9644) |
-| AIBrix | Fixed double counting in Prometheus metrics by publishing engine counter snapshots atomically. | [#3653](https://github.com/vllm-project/aibrix/pull/3653) |
-| AIBrix | Shortened the cache lifetime for stale HTTP route status to two seconds and added regression tests. | [#3563](https://github.com/vllm-project/aibrix/pull/3563) |
-| FreeCache | Fixed a counter that stayed nonzero after clearing the cache or resetting statistics. | [#154](https://github.com/coocood/freecache/pull/154) |
-| LocalAI | Updated JSON grammar rules to reject unescaped control characters in generated strings. | [#13417](https://github.com/mudler/LocalAI/pull/13417) |
-| MaaFramework | Added E7M to the community project directory in the documentation. | [#1671](https://github.com/MaaXYZ/MaaFramework/pull/1671) |
+<details>
+<summary>More projects</summary>
 
-[All merged contributions to other projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AKirep-06+-user%3AKirep-06&type=pullrequests)
+- [MIT 6.824 labs](https://github.com/Kirep-06/mit6.824) — Raft, fault-tolerant key-value storage and sharding in Go.
+- [KirFeed](https://github.com/Kirep-06/kirfeed) — A short-video feed backend with Redis caching and RabbitMQ workers.
 
-## More work
+</details>
 
-- [KirFeed](https://github.com/Kirep-06/kirfeed) · Go backend for a short video feed with Redis caching and RabbitMQ workers.
-- [MIT 6.824 labs](https://github.com/Kirep-06/mit6.824) · Implementations of Raft, fault-tolerant key-value storage, and sharding in Go.
-- [E7M](https://github.com/Kirep-06/E7M) · Epic Seven automation assistant for Windows emulators and Android devices using MaaFramework and Shizuku.
+## Open source
 
-**Contact** · [kirep@qq.com](mailto:kirep@qq.com)
+**[AIBrix #3653](https://github.com/vllm-project/aibrix/pull/3653)** · Prometheus metrics
+
+Each refresh added the engine's entire token count to the previous total. I changed the exporter to publish one atomic snapshot so concurrent scrapes see a consistent count.
+
+**[Open Policy Agent #9824](https://github.com/open-policy-agent/opa/pull/9824)** · Rego compiler
+
+I traced a regression in [my earlier change](https://github.com/open-policy-agent/opa/pull/9763) to a cache array that escaped to the heap. Storing four entries inline and skipping redundant rewrites brought allocations back down from **20,473 to 10,217** per operation in the `RewriteDynamics/10000-4` benchmark.
+
+**[Open Policy Agent #9644](https://github.com/open-policy-agent/opa/pull/9644)** · Rego formatter
+
+I fixed a case where formatting an `in` expression could erase a collection's contents and comments.
+
+<details>
+<summary>More merged pull requests</summary>
+
+- [FreeCache #154](https://github.com/coocood/freecache/pull/154) — Fixed the touch counter after clearing the cache or resetting statistics, and added a regression test.
+- [AIBrix #3563](https://github.com/vllm-project/aibrix/pull/3563) — Limited caching of stale HTTP route status to two seconds.
+- [LocalAI #13417](https://github.com/mudler/LocalAI/pull/13417) — Fixed JSON grammar rules to reject unescaped control characters in strings.
+- [MaaFramework #1671](https://github.com/MaaXYZ/MaaFramework/pull/1671) — Added E7M to the community project directory.
+
+</details>
+
+## GitHub activity
+
+![GitHub activity from 2025-12-21 to 2026-12-26 — 1,075 contributions, 986 commits, 57 pull requests and 106 active days](assets/activity.svg)
+
+<!-- Technology icons from https://github.com/simple-icons/simple-icons/tree/a338307deef6e0736d05b83bc93573210a267ba7/icons -->
