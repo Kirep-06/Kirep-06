@@ -54,6 +54,6 @@ I fixed a case where formatting an `in` expression could erase a collection's co
 
 ## GitHub activity
 
-![GitHub activity from 2025-12-28 to 2026-12-28 — 485 contributions, 381 commits, 72 pull requests and 103 active days](assets/activity.svg)
+![GitHub activity from 2025-12-28 to 2026-12-29 — 509 contributions, 382 commits, 95 pull requests and 104 active days](assets/activity.svg)
 
 <!-- Technology icons from https://github.com/simple-icons/simple-icons/tree/a338307deef6e0736d05b83bc93573210a267ba7/icons -->
