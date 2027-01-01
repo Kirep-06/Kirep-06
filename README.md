@@ -8,7 +8,7 @@ Hi, I'm **Kirep**, a developer in Chengdu, China. I build Android tools and Go s
 
 ## Tools & projects
 
-**[E7M](https://github.com/Kirep-06/E7M)** · Game automation
+**[E7M](https://github.com/Kirep-06/E7M)** · Game automation · [夸克网盘（国内免费下载）](https://pan.quark.cn/s/ce5148915778)
 
 E7M automates tasks in Epic Seven, from refreshing the Secret Shop to running NPC arena battles. It runs on Windows emulators and in the background on Android without root.
 
